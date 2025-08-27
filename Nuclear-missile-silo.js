@@ -13,3 +13,5 @@ function launchAll(launchMissile) {
     setTimeout(() => launchMissile(i), i * 1000);
   }
 }
+
+// or
