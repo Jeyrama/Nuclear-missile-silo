@@ -4,3 +4,6 @@ It should launch 5 missiles each 1 second apart. The current code tries to launc
 Can you fix this for us? You know, it's pretty critical code...
 Note: There are 5 missiles labeled i which is a number in {0, 1, 2, 3, 4}. The missile i should be launched after i seconds.
 */
+
+
+// Solution
