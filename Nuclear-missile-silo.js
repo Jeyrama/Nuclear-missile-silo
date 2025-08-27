@@ -7,3 +7,9 @@ Note: There are 5 missiles labeled i which is a number in {0, 1, 2, 3, 4}. The m
 
 
 // Solution
+
+function launchAll(launchMissile) {
+  for (let i = 0; i < 5; i++) {
+    setTimeout(() => launchMissile(i), i * 1000);
+  }
+}
